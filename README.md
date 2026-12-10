@@ -1,3 +1,9 @@
+> **This repository has moved.** figpress-plotly is now developed in
+> [nstarman/figpress](https://github.com/nstarman/figpress), in
+> [`packages/figpress-plotly`](https://github.com/nstarman/figpress/tree/main/packages/figpress-plotly), with its full history.
+> Releases from 2026.12.10 are tagged `figpress-plotly/vYYYY.MM.DD` there; this repository is archived and stays
+> readable, with its tags and releases up to 2026.10.29.2. Install as before: `pip install figpress-plotly` and `@nstarkman/figpress-plotly` on npm.
+
 # figpress-plotly
 
 A paper's figures in Plotly: one definition gives the print figure the paper publishes (PDF) and
